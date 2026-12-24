@@ -3,7 +3,8 @@ BladeGuard sim/3d/assets Third-Party 3D Asset Licenses
 
 All other .glb files in this directory (gx16_4.glb, dist_box.glb,
 amr2412_battery.glb, xt60_male.glb, jk2501.glb, fdc2214_board.glb,
-fdc1004_adapter.glb, tend_light.glb, rpi5_case.glb, rpi5_fan.glb) are
+fdc1004_adapter.glb, tend_tpws5.glb, rpi5_case.glb, rpi5_fan.glb,
+hand_right.glb) are
 original self-authored models created for BladeGuard. No third-party CAD
 files or photos are embedded. Shapes follow public product photos and
 drawings; dimensions are partly estimated. Product names and markings
@@ -28,30 +29,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
-----------------------------------------------------------------------
-2. hand_right.glb
-Derived from @webxr-input-profiles/assets (profiles/generic-hand/right.glb)
-Source: https://github.com/immersive-web/webxr-input-profiles
-----------------------------------------------------------------------
-MIT License
-
-Copyright (c) 2019 Amazon
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is furnished
-to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice (including the next
-paragraph) shall be included in all copies or substantial portions of the
-Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
-OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
-WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
-OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
