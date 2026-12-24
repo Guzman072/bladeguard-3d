@@ -3,7 +3,7 @@ BladeGuard sim/3d/assets Third-Party 3D Asset Licenses
 
 All other .glb files in this directory (gx16_4.glb, dist_box.glb,
 amr2412_battery.glb, xt60_male.glb, jk2501.glb, fdc2214_board.glb,
-fdc1004_adapter.glb, tend_tpws5.glb, rpi5_case.glb, rpi5_fan.glb,
+fdc1004_adapter.glb, fdc1004evm.glb, tend_tpws5.glb, rpi5_case.glb, rpi5_fan.glb,
 hand_right.glb) are
 original self-authored models created for BladeGuard. No third-party CAD
 files or photos are embedded. Shapes follow public product photos and
